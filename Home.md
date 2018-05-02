@@ -1,55 +1,39 @@
-# heading1
-## heading2
-### heading3
-
-### T1 Bifactors Project Wiki
-
-########################################
-#### DATA PREP ####
-########################################
+# T1 Bifactors Project Wiki
+## DATA PREP 
 1. Use the script "DataPrep_T1Bifactors.R" to preprocess the data. This script will:
-1.    a. Load all data files
-1.    d. Transform age from months to years and define age squared
-1.    e. Recode male as 0 and female as 1
-1.    f. Define the white vs nonwhite groups
-1.    c. Remove redundant variables
-1.    d. Rename Jacobian and Ravens (18 components) variables
-1.    e. Create lobe variables
-1.    g. Merge the data files
-1.    h. Exclude based on healthExcludev2 and t1Exclude (and calculate how many are missing at each step)
-1.    i. Exclude those missing clinical data
-1.    l. Calculate how many were on psychiatric psychotropic medications at the time of scanning.
-1.    m. Define the psychopathology screening diagnoses
-1.    n. Create summary diagnostic variables
-1.    j. Save the subject level data in a .csv file
-1.    m. Exclude those on psychiatric psychotropic meds and save as a separate data file for sensitivity analyses.
+1. Load all data files
+1. Transform age from months to years and define age squared
+1. Recode male as 0 and female as 1
+1. Define the white vs nonwhite groups
+1. Remove redundant variables
+1. Rename Jacobian and Ravens (18 components) variables
+1. Create lobe variables
+1. Merge the data files
+1. Exclude based on healthExcludev2 and t1Exclude (and calculate how many are missing at each step)
+1. Exclude those missing clinical data
+1. Calculate how many were on psychiatric psychotropic medications at the time of scanning.
+1. Define the psychopathology screening diagnoses
+1. Create summary diagnostic variables
+1. Save the subject level data in a .csv file
+1. Exclude those on psychiatric psychotropic meds and save as a separate data file for sensitivity analyses.
 
-###########################################
-#### NMF ANALYSES FOR CT DATA ####
-###########################################
-
+## NMF ANALYSES FOR CT DATA 
 Please see the NMF wiki "".
 
-######################
-#### GAM ANALYSES ####
-######################
+## GAM ANALYSES 
+### Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/02_GamAnalyses_T1Bifactors_ctNMF.R" to run the GAM analyses. This script will generate the results for "Supplemental Table 1_CT 18 NMF components." This script will also analyze which ctNMF network is significantly associated with fear dimension of the bifactor model.
+1. Run the entire script
+1. Nmf_fear_fdr <- this will print significant networks.
+1. fear_coeff <- this will print model summary for the significant networks.
+* under "formula," you can check which network component is of interest for that table.
+* under "parametric coefficient" section, refer to the row "phobia_4factorsv2"
+* Here, we get the B, SE, t* values that goes into the table (B=estimate, SE = std.error,t*=t-value)
+(Values in the table are rounded to the nearest hundredth.)
+* We don't get p-values from this table because we need to do fdr-correction for the p-values.
+1. p_fear_fdr_round <- this will print fdr-corrected p-values rounded to thousandth.
+(these p-values go into p_fdr column of the table).
 
-1. Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/02_GamAnalyses_T1Bifactors_ctNMF.R" to run the GAM analyses. This script will generate the results for "Supplemental Table 1_CT 18 NMF components." This script will also analyze which ctNMF network is significantly associated with fear dimension of the bifactor model.
-   a. Run the entire script
-   b. Nmf_fear_fdr <- this will print significant networks.
-   c. fear_coeff <- this will print model summary for the significant networks.
-      (i) under "formula," you can check which network component is of interest for that table.
-      (ii) under "parametric coefficient" section, refer to the row "phobia_4factorsv2"
-          Here, we get the B, SE, t* values that goes into the table (B=estimate, SE = std.error,t*=t-value)
-          (Values in the table are rounded to the nearest hundredth.)
-          We don't get p-values from this table because we need to do fdr-correction for the p-values.
-   d. p_fear_fdr_round <- this will print fdr-corrected p-values rounded to thousandth.
-      (these p-values go into p_fdr column of the table).
-
-##############################
-#### SENSITIVITY ANALYSES ####
-##############################
-
+## SENSITIVITY ANALYSES
 1. Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/03_GamAnalyses_T1Bifactors_ctNMF_combined.R" to run the sensitivity analyses. This script will generate the results for "Supplemental Table 2_ctNMF vs fear_SensitivityCombined." This script analyses which ctNMF network is significantly associated with the fear dimension of the bifactor models, after taking account into following additional factors: maternal level of education, total brain volume, and in no psychiatric medication sample.
    a. Run the entire script
    b. Nmf_fear_fdr <- this will print significant networks.
