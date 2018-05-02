@@ -34,32 +34,26 @@ Please see the NMF wiki "".
 (these p-values go into p_fdr column of the table).
 
 ## SENSITIVITY ANALYSES
-1. Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/03_GamAnalyses_T1Bifactors_ctNMF_combined.R" to run the sensitivity analyses. This script will generate the results for "Supplemental Table 2_ctNMF vs fear_SensitivityCombined." This script analyses which ctNMF network is significantly associated with the fear dimension of the bifactor models, after taking account into following additional factors: maternal level of education, total brain volume, and in no psychiatric medication sample.
-   a. Run the entire script
-   b. Nmf_fear_fdr <- this will print significant networks.
-   c. models <- this will print model summary for the entire networks; we look at 13 networks that were significant in the main GAM analysis (which are network 1, 2, 3, 5, 7, 9, 10, 11, 12, 13, 14, 16, 18).
-      (i) under "formula," you can check which network component is of interest for that table.
-      (ii) under "parametric coefficient" section, refer to the row "phobia_4factorsv2"
-          Here, we get the B, SE, t* values that goes into the table (B=estimate, SE = std.error,t*=t-value)
-          (Values in the table are rounded to the nearest hundredth.)
-   d. p_fear_fdr_round <- this will print fdr-corrected p-values rounded to thousandth.
-      (these p-values go into p_fdr column of the table).
+### Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/03_GamAnalyses_T1Bifactors_ctNMF_combined.R" to run the sensitivity analyses. This script will generate the results for "Supplemental Table 2_ctNMF vs fear_SensitivityCombined." This script analyses which ctNMF network is significantly associated with the fear dimension of the bifactor models, after taking account into following additional factors: maternal level of education, total brain volume, and in no psychiatric medication sample.
+1. Run the entire script
+1. Nmf_fear_fdr <- this will print significant networks.
+1. models <- this will print model summary for the entire networks; we look at 13 networks that were significant in the main GAM analysis (which are network 1, 2, 3, 5, 7, 9, 10, 11, 12, 13, 14, 16, 18).
+1. 1. under "formula," you can check which network component is of interest for that table.
+1. 1. under "parametric coefficient" section, refer to the row "phobia_4factorsv2"
+1. 1. Here, we get the B, SE, t* values that goes into the table (B=estimate, SE = std.error,t*=t-value)
+1. 1. (Values in the table are rounded to the nearest hundredth.)
+1. p_fear_fdr_round <- this will print fdr-corrected p-values rounded to thousandth.
+(these p-values go into p_fdr column of the table).
 
-######################
-#### DEMOGRAPHICS ####
-######################
+## DEMOGRAPHICS
+### Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/04_Demographics.R" to obtain the demographics for Table 1. Demographics include:
+1. Mean age, Standard Deviation of the age, age range
+1. Number of males and females
+1. Number of Caucasians and non-Caucasians
+1. Maternal level of education (<12 years, >12 years, missing)
+1. Lifetime prevalence of psychiatric disorders.
+1. Percentages on psychiatric medications.
 
-1. Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/04_Demographics.R" to obtain the demographics for Table 1. Demographics include:
-   a. Mean age, Standard Deviation of the age, age range
-   b. Number of males and females
-   c. Number of Caucasians and non-Caucasians
-   d. Maternal level of education (<12 years, >12 years, missing)
-   e. Lifetime prevalence of psychiatric disorders.
-   f. Percentages on psychiatric medications.
-
-######################
-#### SCATTERPLOTS ####
-######################
-
-1. Use the script "Scatterplots.R" to make scatterplots of ct by fear.
+## SCATTERPLOTS
+Use the script "Scatterplots.R" to make scatterplots of ct by fear.
 
