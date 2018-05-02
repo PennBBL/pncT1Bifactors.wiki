@@ -21,7 +21,7 @@
 Please see the NMF wiki "".
 
 ## GAM ANALYSES 
-### Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/02_GamAnalyses_T1Bifactors_ctNMF.R" to run the GAM analyses. This script will generate the results for "Supplemental Table 1_CT 18 NMF components." This script will also analyze which ctNMF network is significantly associated with fear dimension of the bifactor model.
+### Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/02_GamAnalyses_T1Bifactors_ctNMF.R" to run the GAM analyses. This script will generate the results for "Supplemental Table 1_CT 18 NMF components." This script analyzes which ctNMF network is significantly associated with fear dimension of the bifactor model.
 1. Run the entire script
 1. Nmf_fear_fdr <- this will print significant networks.
 1. fear_coeff <- this will print model summary for the significant networks.
