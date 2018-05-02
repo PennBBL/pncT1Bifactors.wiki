@@ -8,21 +8,21 @@
 #### DATA PREP ####
 ########################################
 1. Use the script "DataPrep_T1Bifactors.R" to preprocess the data. This script will:
-   a. Load all data files
-   d. Transform age from months to years and define age squared
-   e. Recode male as 0 and female as 1
-   f. Define the white vs nonwhite groups
-   c. Remove redundant variables
-   d. Rename Jacobian and Ravens (18 components) variables
-   e. Create lobe variables
-   g. Merge the data files
-   h. Exclude based on healthExcludev2 and t1Exclude (and calculate how many are missing at each step)
-   i. Exclude those missing clinical data
-   l. Calculate how many were on psychiatric psychotropic medications at the time of scanning.
-   m. Define the psychopathology screening diagnoses
-   n. Create summary diagnostic variables
-   j. Save the subject level data in a .csv file
-   m. Exclude those on psychiatric psychotropic meds and save as a separate data file for sensitivity analyses.
+1.    a. Load all data files
+1.    d. Transform age from months to years and define age squared
+1.    e. Recode male as 0 and female as 1
+1.    f. Define the white vs nonwhite groups
+1.    c. Remove redundant variables
+1.    d. Rename Jacobian and Ravens (18 components) variables
+1.    e. Create lobe variables
+1.    g. Merge the data files
+1.    h. Exclude based on healthExcludev2 and t1Exclude (and calculate how many are missing at each step)
+1.    i. Exclude those missing clinical data
+1.    l. Calculate how many were on psychiatric psychotropic medications at the time of scanning.
+1.    m. Define the psychopathology screening diagnoses
+1.    n. Create summary diagnostic variables
+1.    j. Save the subject level data in a .csv file
+1.    m. Exclude those on psychiatric psychotropic meds and save as a separate data file for sensitivity analyses.
 
 ###########################################
 #### NMF ANALYSES FOR CT DATA ####
