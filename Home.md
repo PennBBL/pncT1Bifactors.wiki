@@ -25,11 +25,11 @@ Please see the NMF wiki "".
 1. Run the entire script
 1. Nmf_fear_fdr <- this will print significant networks.
 1. fear_coeff <- this will print model summary for the significant networks.
-* under "formula," you can check which network component is of interest for that table.
-* under "parametric coefficient" section, refer to the row "phobia_4factorsv2"
-* Here, we get the B, SE, t* values that goes into the table (B=estimate, SE = std.error,t*=t-value)
-(Values in the table are rounded to the nearest hundredth.)
-* We don't get p-values from this table because we need to do fdr-correction for the p-values.
+* under "formula," you can check which network component is of interest for that table.``
+* under "parametric coefficient" section, refer to the row "phobia_4factorsv2"``
+* Here, we get the B, SE, t* values that goes into the table (B=estimate, SE = std.error,t*=t-value)``
+(Values in the table are rounded to the nearest hundredth.)``
+* We don't get p-values from this table because we need to do fdr-correction for the p-values.``
 1. p_fear_fdr_round <- this will print fdr-corrected p-values rounded to thousandth.
 (these p-values go into p_fdr column of the table).
 
