@@ -23,8 +23,8 @@
 ## GAM ANALYSES 
 ### Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/02_GamAnalyses_T1Bifactors_ctNMF.R" to run the GAM analyses. The script generates the results for "Table 2_CT 18 NMF components." The script analyzes which ctNMF networks are significantly associated with the fear dimension of the bifactor model.
 1. Run the entire script
-1. ``Nmf_fear_fdr`` : prints significant networks.
-1. ``fear_coeff`` : prints model summary for the significant networks.
+1. ``Nmf_fear_fdr`` : prints the significant ctNMF networks.
+1. ``fear_coeff`` : prints the model summaries for the significant ctNMF networks.
 
      - Under "formula," you can check which network component is of interest for that table.
 
@@ -37,8 +37,8 @@
 ## SENSITIVITY ANALYSES
 ### Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/03_GamAnalyses_T1Bifactors_ctNMF_combined.R" to run the sensitivity analyses. The script generates the results for "Supplemental Table 1_ctNMF vs fear_SensitivityCombined." The script analyses which ctNMF networks are significantly associated with the fear dimension of the bifactor models, after taking account into additional factors (maternal level of education and total brain volume in no psychiatric medication sample).
 1. Run the entire script
-1. ``Nmf_fear_fdr`` : prints significant networks
-1. ``models`` : prints model summary for the entire networks; we look at 13 networks that were significant in the main GAM analysis (which are network 1, 2, 3, 5, 7, 9, 10, 11, 12, 13, 14, 16, 18)
+1. ``Nmf_fear_fdr`` : prints the significant ctNMF networks
+1. ``models`` : prints the model summary for the entire networks; we report values for thirteen ctNMF networks that were significant in the main GAM analysis (which are network 1, 2, 3, 5, 7, 9, 10, 11, 12, 13, 14, 16, and 18)
 
      - under "formula," you can check which network component is of interest for that table.
 
