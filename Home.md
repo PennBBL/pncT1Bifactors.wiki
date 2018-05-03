@@ -18,31 +18,40 @@
 1. Exclude those on psychiatric psychotropic meds and save as a separate data file for sensitivity analyses.
 
 ## NMF ANALYSES FOR CT DATA 
-Please see the NMF wiki "".
+Please see the NMF wiki.
 
 ## GAM ANALYSES 
 ### Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/02_GamAnalyses_T1Bifactors_ctNMF.R" to run the GAM analyses. This script will generate the results for "Supplemental Table 1_CT 18 NMF components." This script analyzes which ctNMF network is significantly associated with fear dimension of the bifactor model.
 1. Run the entire script
-1. Nmf_fear_fdr <- this will print significant networks.
-1. fear_coeff <- this will print model summary for the significant networks.
-* under "formula," you can check which network component is of interest for that table.``
-* under "parametric coefficient" section, refer to the row "phobia_4factorsv2"``
-* Here, we get the B, SE, t* values that goes into the table (B=estimate, SE = std.error,t*=t-value)``
-(Values in the table are rounded to the nearest hundredth.)``
-* We don't get p-values from this table because we need to do fdr-correction for the p-values.``
-1. p_fear_fdr_round <- this will print fdr-corrected p-values rounded to thousandth.
+1. ``Nmf_fear_fdr`` <- this prints significant networks.
+1. ``fear_coeff`` <- this prints model summary for the significant networks.
+
+     - Under "formula," you can check which network component is of interest for that table.
+
+     - Under "parametric coefficient" section, refer to the row "phobia_4factorsv2"
+
+     - Here, we get the B, SE, t* values that goes into the table (B=estimate, SE = std.error,t*=t-value)
+      (Values in the table are rounded to the nearest hundredth.)
+
+     - We don't get p-values from this table because we need to do fdr-correction for the p-values.
+
+1. ``p_fear_fdr_round`` <- this prints fdr-corrected p-values rounded to thousandth.
 (these p-values go into p_fdr column of the table).
 
 ## SENSITIVITY ANALYSES
 ### Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/03_GamAnalyses_T1Bifactors_ctNMF_combined.R" to run the sensitivity analyses. This script will generate the results for "Supplemental Table 2_ctNMF vs fear_SensitivityCombined." This script analyses which ctNMF network is significantly associated with the fear dimension of the bifactor models, after taking account into following additional factors: maternal level of education, total brain volume, and in no psychiatric medication sample.
 1. Run the entire script
-1. Nmf_fear_fdr <- this will print significant networks.
-1. models <- this will print model summary for the entire networks; we look at 13 networks that were significant in the main GAM analysis (which are network 1, 2, 3, 5, 7, 9, 10, 11, 12, 13, 14, 16, 18).
-1. 1. under "formula," you can check which network component is of interest for that table.
-1. 1. under "parametric coefficient" section, refer to the row "phobia_4factorsv2"
-1. 1. Here, we get the B, SE, t* values that goes into the table (B=estimate, SE = std.error,t*=t-value)
-1. 1. (Values in the table are rounded to the nearest hundredth.)
-1. p_fear_fdr_round <- this will print fdr-corrected p-values rounded to thousandth.
+1. ``Nmf_fear_fdr`` : this prints significant networks.
+1. ``models`` : this prints model summary for the entire networks; we look at 13 networks that were significant in the main GAM analysis (which are network 1, 2, 3, 5, 7, 9, 10, 11, 12, 13, 14, 16, 18).
+
+     - under "formula," you can check which network component is of interest for that table.
+
+     - under "parametric coefficient" section, refer to the row "phobia_4factorsv2"
+
+     - Here, we get the B, SE, t* values that goes into the table (B=estimate, SE = std.error,t*=t-value)
+     (Values in the table are rounded to the nearest hundredth.)
+
+1. ``p_fear_fdr_round`` <- this prints fdr-corrected p-values rounded to thousandth.
 (these p-values go into p_fdr column of the table).
 
 ## DEMOGRAPHICS
