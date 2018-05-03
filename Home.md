@@ -21,7 +21,11 @@ Use the script "DataPrep_T1Bifactors.R" to preprocess the data. The script will:
 Please see the NMF wiki.
 
 ## GAM ANALYSES 
-Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/02_GamAnalyses_T1Bifactors_ctNMF.R" to run the GAM analyses. The script analyzes which ctNMF networks are significantly associated with the fear dimension of the bifactor model. 
+Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/02_GamAnalyses_T1Bifactors_ctNMF.R" to run the GAM analyses. The script analyzes which ctNMF networks are significantly associated with the fear dimension of the bifactor model. It will:
+* Load the preprocessed subject data
+* Run GAM model (18 NMF components ~ spline age, sex, average manual rating, bifactor scores)
+* Generate summary tables for the 18 GAM models (one for each ctNMF network)
+* Generate FDR-corrected p-values
 
 The results from this script goes to "Table 2_CT 18 NMF components." 
 1. Run the entire script
