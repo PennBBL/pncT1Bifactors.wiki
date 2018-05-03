@@ -28,7 +28,7 @@ Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/0
 
      - Under "formula," you can check which network component is of interest for that table.
 
-     - Under "parametric coefficient" section, use the row "phobia_4factorsv2" to get the B, SE, t* values (B=estimate, SE = std.error,t*=t-value) (Values in the table are rounded to the nearest hundredth).
+     - Under "parametric coefficient" section, use the row "phobia_4factorsv2" to get the B, SE, t* values (B=estimate, SE = std.error,t*=t-value) (Round values to the nearest hundredth for the report).
 
      - We don't get p-values from here because we need fdr-corrected p-values.
 
@@ -42,8 +42,7 @@ Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/0
 
      - under "formula," you can check which network component is of interest for that table.
 
-     - under "parametric coefficient" section, use the row "phobia_4factorsv2" to get the B, SE, t* values (B=estimate, SE = std.error,t*=t-value)
-     (Values in the table are rounded to the nearest hundredth).
+     - under "parametric coefficient" section, use the row "phobia_4factorsv2" to get the B, SE, t* values (B=estimate, SE = std.error,t*=t-value) (Round values to the nearest hundredth for the report).
 
 1. ``p_fear_fdr_round`` : prints fdr-corrected p-values rounded to thousandth (these p-values go into p_fdr column of the result table).
 
