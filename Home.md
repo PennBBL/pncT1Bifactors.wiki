@@ -32,7 +32,7 @@ The results from this script goes to "Table 2_CT 18 NMF components."
 * ``fear_coeff`` : prints the model summaries for the significant ctNMF networks.  
      - Under "formula," you can check which network component is of interest for that table.  
      - Under "parametric coefficient" section, use the row "phobia_4factorsv2" to get the B, SE, t* values (B=estimate, SE = std.error,t*=t-value) (Round values to the nearest hundredth).  
-     - We don't get p-values from here because we need fdr-corrected p-values.  
+     - We don't get p-values from here because we need FDR-corrected p-values.  
 * ``p_fear_fdr_round`` : prints FDR-corrected p-values rounded to the thousandth (p_fdr).
 
 ## SENSITIVITY ANALYSES
