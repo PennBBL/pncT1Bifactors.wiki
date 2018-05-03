@@ -32,8 +32,7 @@
 
      - We don't get p-values from this table because we need to do fdr-correction for the p-values.
 
-1. ``p_fear_fdr_round`` : prints fdr-corrected p-values rounded to thousandth.
-(these p-values go into p_fdr column of the table).
+1. ``p_fear_fdr_round`` : prints fdr-corrected p-values rounded to thousandth (these p-values go into p_fdr column of the table).
 
 ## SENSITIVITY ANALYSES
 ### Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/03_GamAnalyses_T1Bifactors_ctNMF_combined.R" to run the sensitivity analyses. The script generates the results for "Supplemental Table 2_ctNMF vs fear_SensitivityCombined." The script analyses which ctNMF networks are significantly associated with the fear dimension of the bifactor models, after taking account into additional factors (maternal level of education and total brain volume in no psychiatric medication sample).
@@ -46,8 +45,7 @@
      - under "parametric coefficient" section, use the row "phobia_4factorsv2" to get the B, SE, t* values (B=estimate, SE = std.error,t*=t-value)
      (Values in the table are rounded to the nearest hundredth.)
 
-1. ``p_fear_fdr_round`` : prints fdr-corrected p-values rounded to thousandth.
-(these p-values go into p_fdr column of the table).
+1. ``p_fear_fdr_round`` : prints fdr-corrected p-values rounded to thousandth (these p-values go into p_fdr column of the table).
 
 ## DEMOGRAPHICS
 ### Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/04_Demographics.R" to obtain the demographics for Table 1. Demographics include:
