@@ -57,5 +57,5 @@ Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/0
 * Percentages on psychiatric medications
 
 ## SCATTERPLOTS
-### Use the script "Scatterplots.R" to make scatterplots of ct by fear.
+Use the script "Scatterplots.R" to make scatterplots of ct by fear.
 
