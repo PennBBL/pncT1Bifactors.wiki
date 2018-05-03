@@ -1,6 +1,6 @@
 # T1 Bifactors Project Wiki
 ## DATA PREP 
-### Use the script "DataPrep_T1Bifactors.R" to preprocess the data. The script will:
+Use the script "DataPrep_T1Bifactors.R" to preprocess the data. The script will:
 * Load all data files
 * Transform age from months to years and define age squared
 * Recode male as 0 and female as 1
@@ -18,10 +18,10 @@
 * Exclude those on psychiatric psychotropic meds and save as a separate data file for sensitivity analyses
 
 ## NMF ANALYSES FOR CT DATA 
-### Please see the NMF wiki.
+Please see the NMF wiki.
 
 ## GAM ANALYSES 
-### Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/02_GamAnalyses_T1Bifactors_ctNMF.R" to run the GAM analyses. The script generates the results for "Table 2_CT 18 NMF components." The script analyzes which ctNMF networks are significantly associated with the fear dimension of the bifactor model.
+Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/02_GamAnalyses_T1Bifactors_ctNMF.R" to run the GAM analyses. The script generates the results for "Table 2_CT 18 NMF components." The script analyzes which ctNMF networks are significantly associated with the fear dimension of the bifactor model.
 1. Run the entire script
 1. ``Nmf_fear_fdr`` : prints the significant ctNMF networks.
 1. ``fear_coeff`` : prints the model summaries for the significant ctNMF networks.
@@ -35,7 +35,7 @@
 1. ``p_fear_fdr_round`` : prints fdr-corrected p-values rounded to thousandth (these p-values go into p_fdr column of the table).
 
 ## SENSITIVITY ANALYSES
-### Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/03_GamAnalyses_T1Bifactors_ctNMF_combined.R" to run the sensitivity analyses. The script generates the results for "Supplemental Table 1_ctNMF vs fear_SensitivityCombined." The script analyses which ctNMF networks are significantly associated with the fear dimension of the bifactor models, after taking account into additional factors (maternal level of education and total brain volume in no psychiatric medication sample).
+Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/03_GamAnalyses_T1Bifactors_ctNMF_combined.R" to run the sensitivity analyses. The script generates the results for "Supplemental Table 1_ctNMF vs fear_SensitivityCombined." The script analyses which ctNMF networks are significantly associated with the fear dimension of the bifactor models, after taking account into additional factors (maternal level of education and total brain volume in no psychiatric medication sample).
 1. Run the entire script
 1. ``Nmf_fear_fdr`` : prints the significant ctNMF networks
 1. ``models`` : prints the model summary for the entire networks; we report values for thirteen ctNMF networks that were significant in the main GAM analysis (which are network 1, 2, 3, 5, 7, 9, 10, 11, 12, 13, 14, 16, and 18)
@@ -48,7 +48,7 @@
 1. ``p_fear_fdr_round`` : prints fdr-corrected p-values rounded to thousandth (these p-values go into p_fdr column of the table).
 
 ## DEMOGRAPHICS
-### Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/04_Demographics.R" to obtain the demographics for Table 1. Demographics include:
+Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/04_Demographics.R" to obtain the demographics for Table 1. Demographics include:
 * Mean age, standard deviation of the age, age range
 * Number of males and females
 * Number of Caucasians and non-Caucasians
