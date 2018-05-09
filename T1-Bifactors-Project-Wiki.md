@@ -20,7 +20,7 @@ Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/DataPrep_T1Bi
 Please see the NMF wiki: https://github.com/PennBBL/pncNMF/wiki
 
 ## GAM analyses 
-Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/GamAnalyses_T1Bifactors_ctNMF.R` to run the GAM analyses. The script analyzes which ctNMF networks are significantly associated with the fear dimension of the bifactor model. It will:
+Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/GamAnalyses_T1Bifactors_ctNMF.R` to run the GAM analyses. The script analyzes which ctNMF networks are significantly associated with the fear dimension of the bifactor model. It will:
 * Load the preprocessed subject data (n=1394)
 * Run GAM model (18 NMF components ~ spline age, sex, average manual rating, bifactor scores)
 * Generate summary tables for the 18 GAM models (one for each ctNMF network)
@@ -35,7 +35,7 @@ The results from this script goes to "Table 2_CT 18 NMF components."
 * ``p_fear_fdr_round`` : prints FDR-corrected p-values rounded to the thousandth (p_fdr).
 
 ## Sensitivity analyses
-Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/GamAnalyses_T1Bifactors_ctNMF_combined.R` to run the sensitivity analyses. The script analyses which ctNMF networks are significantly associated with the fear dimension of the bifactor models, after taking account into additional factors (maternal level of education and total brain volume in no psychiatric medication sample). It will:
+Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/GamAnalyses_T1Bifactors_ctNMF_combined.R` to run the sensitivity analyses. The script analyses which ctNMF networks are significantly associated with the fear dimension of the bifactor models, after taking account into additional factors (maternal level of education and total brain volume in no psychiatric medication sample). It will:
 * Load the preprocessed subject data (n=1239, uses no psych med sample)
 * Run GAM model (18 NMF components ~ spline age, sex, average manual rating, maternal level of education, total brain volume, bifactor scores)
 * Generate summary tables for the 18 GAM models (one for each ctNMF network)
@@ -49,7 +49,7 @@ The results from this script goes to "Supplemental Table 1_ctNMF vs fear_Sensiti
 * ``p_fear_fdr_round`` : prints FDR-corrected p-values rounded to the thousandth (p_fdr).
 
 ## Demographics
-Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/04_Demographics.R` to obtain the demographics for Table 1. Demographics include:
+Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/Demographics.R` to obtain the demographics for Table 1. Demographics include:
 * Mean age, standard deviation of the age, age range
 * Number of males and females
 * Number of Caucasians and non-Caucasians
@@ -58,5 +58,5 @@ Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/0
 * Percentages on psychiatric medications
 
 ## Scatterplots
-Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/Scatterplots.R` to make scatterplots of ct by fear.
+Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/Scatterplots.R` to make scatterplots of ct by fear.
 
