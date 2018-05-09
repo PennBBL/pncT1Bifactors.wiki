@@ -1,4 +1,4 @@
-## DATA PREP 
+## Data preparation 
 Use the script "DataPrep_T1Bifactors.R" to preprocess the data. The script will:
 * Load all data files
 * Transform age from months to years and define age squared
@@ -16,10 +16,10 @@ Use the script "DataPrep_T1Bifactors.R" to preprocess the data. The script will:
 * Save the subject level data in a .csv file
 * Exclude those on psychiatric psychotropic meds and save as a separate data file for sensitivity analyses
 
-## NMF ANALYSES FOR CT DATA 
+## NMF analyses for CT data 
 Please see the NMF wiki: https://github.com/PennBBL/pncNMF/wiki
 
-## GAM ANALYSES 
+## GAM analyses 
 Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/02_GamAnalyses_T1Bifactors_ctNMF.R" to run the GAM analyses. The script analyzes which ctNMF networks are significantly associated with the fear dimension of the bifactor model. It will:
 * Load the preprocessed subject data (n=1394)
 * Run GAM model (18 NMF components ~ spline age, sex, average manual rating, bifactor scores)
@@ -34,7 +34,7 @@ The results from this script goes to "Table 2_CT 18 NMF components."
      - We don't get p-values from here because we need FDR-corrected p-values.  
 * ``p_fear_fdr_round`` : prints FDR-corrected p-values rounded to the thousandth (p_fdr).
 
-## SENSITIVITY ANALYSES
+## Sensitivity analyses
 Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/03_GamAnalyses_T1Bifactors_ctNMF_combined.R" to run the sensitivity analyses. The script analyses which ctNMF networks are significantly associated with the fear dimension of the bifactor models, after taking account into additional factors (maternal level of education and total brain volume in no psychiatric medication sample). It will:
 * Load the preprocessed subject data (n=1239, uses no psych med sample)
 * Run GAM model (18 NMF components ~ spline age, sex, average manual rating, maternal level of education, total brain volume, bifactor scores)
@@ -48,7 +48,7 @@ The results from this script goes to "Supplemental Table 1_ctNMF vs fear_Sensiti
      - under "parametric coefficient" section, use the row "phobia_4factorsv2" to get the B, SE, t* values (B=estimate, SE = std.error,t*=t-value) (Round values to the nearest hundredth).  
 * ``p_fear_fdr_round`` : prints FDR-corrected p-values rounded to the thousandth (p_fdr).
 
-## DEMOGRAPHICS
+## Demographics
 Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/04_Demographics.R" to obtain the demographics for Table 1. Demographics include:
 * Mean age, standard deviation of the age, age range
 * Number of males and females
@@ -57,6 +57,6 @@ Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/0
 * Lifetime prevalence of psychiatric disorders
 * Percentages on psychiatric medications
 
-## SCATTERPLOTS
+## Scatterplots
 Use the script "Scatterplots.R" to make scatterplots of ct by fear.
 
