@@ -17,7 +17,7 @@ Use the script "DataPrep_T1Bifactors.R" to preprocess the data. The script will:
 * Exclude those on psychiatric psychotropic meds and save as a separate data file for sensitivity analyses
 
 ## NMF ANALYSES FOR CT DATA 
-Please see the NMF wiki.
+Please see the NMF wiki: https://github.com/PennBBL/pncNMF/wiki
 
 ## GAM ANALYSES 
 Use the script "/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/replication/02_GamAnalyses_T1Bifactors_ctNMF.R" to run the GAM analyses. The script analyzes which ctNMF networks are significantly associated with the fear dimension of the bifactor model. It will:
