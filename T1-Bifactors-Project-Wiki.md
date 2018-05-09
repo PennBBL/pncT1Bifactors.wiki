@@ -1,4 +1,3 @@
-# T1 Bifactors Project Wiki
 ## DATA PREP 
 Use the script "DataPrep_T1Bifactors.R" to preprocess the data. The script will:
 * Load all data files
