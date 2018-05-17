@@ -57,6 +57,11 @@ Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/pncT1Bifactor
 * Lifetime prevalence of psychiatric disorders
 * Percentages on psychiatric medications
 
-## Scatterplots
-Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/pncT1Bifactors/Scatterplots.R` to make scatterplots of ct by fear.
+## Figures and Scatterplots
+* Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/pncT1Bifactors/Scatterplots.R` to make scatterplots of ct by fear.
+* Use the scripts Figure_BifactorsByDiagnoses.R and Figure_CorrTraitsByDiagnoses.R to make the bifactor or correlated traits by diagnosis figures.
+
+## NMF components as predictors of Fear
+* Use the script NmfPredictsFear_T1Bifactors.R to test whether NMF components provide predictive power above and beyond demographics info only. 
+
 
