@@ -1,20 +1,20 @@
 ## Data preparation 
-Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/DataPrep_T1Bifactors.R` to preprocess the data. The script will:
-* Load all data files
-* Transform age from months to years and define age squared
-* Recode male as 0 and female as 1
-* Define the white vs nonwhite groups
-* Remove redundant variables
-* Rename Jacobian and Ravens (18 components) variables
-* Create lobe variables
-* Merge the data files
-* Exclude based on healthExcludev2 and t1Exclude (and calculate how many are missing at each step)
-* Exclude those missing clinical data
+Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/pncT1Bifactors/DataPrep_T1Bifactors.R` to preprocess the data. The script will:
+* Load all data files.
+* Transform age from months to years and define age squared.
+* Recode male as 0 and female as 1 and make sex a factor.
+* Define a dichotomous race variable (white=1, non-white=0) and make it a factor.
+* Remove redundant variables.
+* Prep the Jacobian and Ravens (18 components) files for merging.
+* Create lobe variables.
+* Merge the data files.
+* Exclude based on healthExcludev2 and t1Exclude (and calculate how many are missing at each step).
+* Exclude those missing clinical data.
 * Calculate how many were on psychiatric psychotropic medications at the time of scanning.
-* Define the psychopathology screening diagnoses
-* Create summary diagnostic variables
-* Save the subject level data in a .csv file
-* Exclude those on psychiatric psychotropic meds and save as a separate data file for sensitivity analyses
+* Define the psychopathology screening diagnoses (1=diagnosis, 0=typically developing).
+* Create summary diagnostic variables for the anxious-misery disorders, psychotic disorders, behavioral disorders, fear disorders, and all disorders).
+* Save the subject level data in a .rds file.
+* Exclude those on psychiatric psychotropic meds and save as a separate data file for sensitivity analyses.
 
 ## NMF analyses for CT data 
 Please see the NMF wiki: https://github.com/PennBBL/pncNMF/wiki
