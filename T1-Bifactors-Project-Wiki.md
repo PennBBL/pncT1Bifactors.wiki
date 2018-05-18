@@ -23,7 +23,7 @@ Please see the NMF wiki: https://github.com/PennBBL/pncNMF/wiki
 Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final/GamAnalyses_T1Bifactors_ctNMF.R` to run the GAM analyses. The script analyzes which cortical thickness NMF networks are significantly associated with the fear dimension of the bifactor model. It will:
 * Load the subject data (n=1394) 
 * Run separate GAM models for each of the 18 NMF components.  
-NMF component ~ spline(age) + sex + average manual rating + mood + psychosis + externalizing + fear + overall psychopathology
+`NMF component ~ spline(age) + sex + average manual rating + mood + psychosis + externalizing + fear + overall psychopathology`
 * Pull the p-values for each psychopathology variable (mood, psychosis, externalizing, fear, overall psychopathology).
 * Generate FDR-corrected p-values.
 
@@ -38,8 +38,8 @@ The results from this script were reported in Table 2.
 ## Sensitivity analyses
 Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final/GamAnalyses_T1Bifactors_ctNMF_combined.R` to run the sensitivity analyses. The script analyses which cortical thickness NMF networks are significantly associated with the fear dimension of the bifactor model, after taking account into additional factors (1. maternal level of education, 2. total brain volume, 3. a no psychiatric medication sample). It will:
 * Load the preprocessed subject data (n=1239, uses a no psychiatric psychotropic medication sample).
-* Run separate GAM models for each of the 18 NMF components.
-NMF component ~ spline(age) + sex + average manual rating + maternal level of education + total brain volume + mood + psychosis + externalizing + fear + overall psychopathology
+* Run separate GAM models for each of the 18 NMF components.  
+`NMF component ~ spline(age) + sex + average manual rating + maternal level of education + total brain volume + mood + psychosis + externalizing + fear + overall psychopathology`
 * Pull the p-values for each psychopathology variable (mood, psychosis, externalizing, fear, overall psychopathology).
 * Generate FDR-corrected p-values
 
