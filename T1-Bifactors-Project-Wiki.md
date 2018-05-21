@@ -60,10 +60,23 @@ Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final
 * Percentages on psychiatric medications.
 
 ## Figures and Scatterplots
-* Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final/Scatterplots.R` to make scatterplots of ct by fear.
-* Use the scripts Figure_BifactorsByDiagnoses.R and Figure_CorrTraitsByDiagnoses.R to make the bifactor or correlated traits by diagnosis figures.
+Use the scripts `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final/Figure_BifactorsByDiagnoses.R` and `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final/Figure_CorrTraitsByDiagnoses.R` to make the bifactor or correlated traits by diagnosis figures. The scripts will:  
+* Load the subject level data.
+* Create a table of means and standard deviations for each psychopathology factor (e.g., mood, psychosis, externalizing, fear, overall psychopathology) and for each diagnostic screening category.
+* Plot the values as a bar plot in ggplot.
+* Save the figure as a .png file in `/data/jux/BBL/projects/pncT1AcrossDisorder/TablesFigures`
+
+Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final/Scatterplots.R` to make scatterplots of cortical thickness by fear. The script will:  
+* Load the subject level data and the necessary libraries. 
+* Run the gam model.
+* Use visreg to pass the model information to ggplot for graphing. 
+* `NmfModels[[16]]` specifies which NMF component model I plotted (in this case, NMF component 16).  
+* Save the figure as a .png file in `/data/jux/BBL/projects/pncT1AcrossDisorder/TablesFigures`
 
 ## NMF components as predictors of Fear
-* Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final/NmfPredictsFear_T1Bifactors.R` to test whether NMF components provide predictive power above and beyond demographics info only. 
-
-
+Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final/NmfPredictsFear_T1Bifactors.R` to test whether NMF components provide predictive power above and beyond demographics info only. This script will:
+* Load the subject level data.
+* Run a predictive model in the form: `Fear = age + sex + 18 NMF components`
+* Run a null model in the form: `Fear = age + sex` 
+* Plot predicted fear scores vs actual fear scores.
+* Save the figure as a .jpg file in `/data/jux/BBL/projects/pncT1AcrossDisorder/TablesFigures`
