@@ -52,12 +52,12 @@ The results from this script were reported in Supplemental Table 1.
 
 ## Demographics
 Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final/Demographics.R` to obtain the demographics for Table 1. Demographics include:
-* Mean age, standard deviation of the age, age range
-* Number of males and females
-* Number of Caucasians and non-Caucasians
-* Maternal level of education (<12 years, >12 years, missing)
-* Lifetime prevalence of psychiatric disorders
-* Percentages on psychiatric medications
+* Mean, standard deviation, and range of age.
+* Number of males and females.
+* Number of Caucasians and non-Caucasians.
+* Number of participants in each category of maternal level of education (<12 years education, >12 years education, missing).
+* Lifetime prevalence of psychiatric disorders.
+* Percentages on psychiatric medications.
 
 ## Figures and Scatterplots
 * Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final/Scatterplots.R` to make scatterplots of ct by fear.
