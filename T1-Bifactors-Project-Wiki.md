@@ -44,11 +44,11 @@ Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final
 * Generate FDR-corrected p-values
 
 The results from this script were reported in Supplemental Table 1.
-* ``Nmf_fear_fdr`` : prints the significant ctNMF networks
-* ``models`` : prints the model summary for the entire networks; we report values for thirteen ctNMF networks that were significant in the main GAM analysis (which are network 1, 2, 3, 5, 7, 9, 10, 11, 12, 13, 14, 16, and 18)  
-     - under "formula," you can check which network component is of interest for that table.  
-     - under "parametric coefficient" section, use the row "phobia_4factorsv2" to get the B, SE, t* values (B=estimate, SE = std.error,t*=t-value) (Round values to the nearest hundredth).  
-* ``p_fear_fdr_round`` : prints FDR-corrected p-values rounded to the thousandth (p_fdr).
+* `Nmf_fear_fdr` : lists the NMF components that survive FDR correction.
+* `models` : prints the model summaries for all 18 NMF networks.  
+     - Under "Formula," you can check which network component is of interest for that table.  
+     - Under the "Parametric Coefficients" section, use the row "phobia_4factorsv2" to get the B ("Estimate"), SE ("Std. Error"), and t values (round to the nearest hundredth).  
+* `p_fear_fdr_round` : prints FDR-corrected p-values rounded to the thousandth.
 
 ## Demographics
 Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final/Demographics.R` to obtain the demographics for Table 1. Demographics include:
