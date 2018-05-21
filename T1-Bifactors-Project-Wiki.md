@@ -21,7 +21,7 @@ Please see the NMF wiki: https://github.com/PennBBL/pncNMF/wiki
 
 ## GAM analyses 
 Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final/GamAnalyses_T1Bifactors_ctNMF.R` to run the GAM analyses. The script analyzes which cortical thickness NMF networks are significantly associated with the fear dimension of the bifactor model. It will:
-* Load the subject data (n=1394) 
+* Load the subject data (n=1394). 
 * Run separate GAM models for each of the 18 NMF components.  
 `NMF component ~ spline(age) + sex + average manual rating + mood + psychosis + externalizing + fear + overall psychopathology`
 * Pull the p-values for each psychopathology variable (mood, psychosis, externalizing, fear, overall psychopathology).
@@ -41,7 +41,7 @@ Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final
 * Run separate GAM models for each of the 18 NMF components.  
 `NMF component ~ spline(age) + sex + average manual rating + maternal level of education + total brain volume + mood + psychosis + externalizing + fear + overall psychopathology`
 * Pull the p-values for each psychopathology variable (mood, psychosis, externalizing, fear, overall psychopathology).
-* Generate FDR-corrected p-values
+* Generate FDR-corrected p-values.
 
 The results from this script were reported in Supplemental Table 1.
 * `Nmf_fear_fdr` : lists the NMF components that survive FDR correction.
