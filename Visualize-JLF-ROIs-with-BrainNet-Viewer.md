@@ -28,7 +28,7 @@ Run the function `AssignTValueToAtlas` but check that the paths are correctly sp
 ```  
 This will output an image file in the folder you specified.  
 
-2. Copy the image file to your local computer.  
+2. Copy the image file to your local computer (only if using BrainNet Viewer on your local computer).  
 ```
    sftp username@chead.uphs.upenn.edu
 ```  
@@ -40,5 +40,26 @@ This will output an image file in the folder you specified.
 ```  
 3. Download BrainNet Viewer from `https://www.nitrc.org/frs/?group_id=504` or use the copy on server located here: `/data/jux/BBL/projects/pncT1AcrossDisorder/BrainNetViewer_20171031`  
 
-4. 
+4. To open BrainNet Viewer on the server:
+```
+   matlab -nodesktop
+```  
+```
+   BrainNet
+```  
+5. The BrainNet Viewer GUI will open.  
+   a. File -> Load File  
+   b. Surface: Navigate to `/data/jux/BBL/projects/pncT1AcrossDisorder/BrainNetViewer_20171031/Data/SurfTemplate/`
+and select `BrainMesh_ICBM152.nv`  
+   c. Mapping: Navigate to `/data/jux/BBL/projects/pncT1AcrossDisorder/images/JLF_ct` and select `JLFct_signifROIs_fear.nii`  
+   d. Ok  
+
+6. The BrainNet_Option box will open.  
+   a. Layout: Choose Full View  
+   b. Volume: ROI drawing  
+   c. Ok  
+
+7. The default is each ROI in a different color. To create a custom color palette:  
+   a. Use the function 
+
    
