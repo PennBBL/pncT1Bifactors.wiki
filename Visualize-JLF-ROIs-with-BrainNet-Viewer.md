@@ -5,7 +5,7 @@
 
 ## Create a file with a list of the significant t-values and atlas index numbers  
 
-1. Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPark_BifactorStructure/GamAnalyses_T1Bifactors_JLFct.R` to:  
+1. Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPark_BifactorStructure/GamAnalyses_T1Bifactors_JLFct.R` or to:  
    a. Load the subject data and JLF atlas labels  
    b. Run GAM models with the JLF ROIs derived from cortical thickness data  
    c. Pull the FDR-corrected significant ROI names and t-values into a data frame  
@@ -40,7 +40,10 @@ This will output an image file in the folder you specified.
 ```  
 3. Download BrainNet Viewer from `https://www.nitrc.org/frs/?group_id=504` or use the copy on server located here: `/data/jux/BBL/projects/pncT1AcrossDisorder/BrainNetViewer_20171031`  
 
-4. To open BrainNet Viewer on the server:
+4. To open BrainNet Viewer on the server:  
+```
+   cd /data/jux/BBL/projects/pncT1AcrossDisorder/BrainNetViewer_20171031
+```  
 ```
    matlab -nodesktop
 ```  
@@ -49,9 +52,8 @@ This will output an image file in the folder you specified.
 ```  
 5. The BrainNet Viewer GUI will open.  
    a. File -> Load File  
-   b. Surface: Navigate to `/data/jux/BBL/projects/pncT1AcrossDisorder/BrainNetViewer_20171031/Data/SurfTemplate/`
-and select `BrainMesh_ICBM152.nv`  
-   c. Mapping: Navigate to `/data/jux/BBL/projects/pncT1AcrossDisorder/images/JLF_ct` and select `JLFct_signifROIs_fear.nii`  
+   b. Surface: Select `/data/jux/BBL/projects/pncT1AcrossDisorder/BrainNetViewer_20171031/Data/SurfTemplate/BrainMesh_ICBM152.nv`  
+   c. Mapping: Select `/data/jux/BBL/projects/pncT1AcrossDisorder/images/JLF_ct/JLFct_signifROIs_fear.nii`  
    d. Ok  
 
 6. The BrainNet_Option box will open.  
