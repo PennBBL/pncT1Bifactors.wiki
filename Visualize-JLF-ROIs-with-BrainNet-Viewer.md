@@ -3,16 +3,14 @@
 **Replicator**:   
 **Goal**: To generate brain images using BrainNet Viewer (a software application used to view structures in 3D).
 
-## Create a file with a list of the significant t-values and atlas index numbers.  
-
-Example using data from the T1 Bifactors project:
+## Create a file with a list of the significant t-values and atlas index numbers  
 
 1. Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPark_BifactorStructure/GamAnalyses_T1Bifactors_JLFct.R` to:  
    a. Load the subject data and JLF atlas labels  
    b. Run GAM models with the JLF ROIs derived from cortical thickness data  
    c. Pull the FDR-corrected significant ROI names and t-values into a data frame  
    d. Merge with the JLF atlas file to add index numbers that correspond to the significant ROIs  
-   e. Save as a .csv file  
+   e. Save just the t-values and index numbers as a .csv file  
 
 ## Create an image with t-values assigned to each significant region
 1. Use the function: `AssignTValueToAtlas.m` to assign the significant t-values to the JLF atlas for input into BrainNet Viewer.   
@@ -21,7 +19,7 @@ First, make sure your atlas is in .nii format (not .nii.gz).
 ```
    fslchfiletype NIFTI *.nii.gz  
 ```  
-Run the function AssignTValueToAtlas. Check that the paths are correctly specified in `Run_AssignTValueToAtlas_ctFear.m` before running.  
+Run the function `AssignTValueToAtlas` but check that the paths are correctly specified in `Run_AssignTValueToAtlas_ctFear.m` before running.  
 ```
    matlab -nodesktop
 ```  
@@ -40,7 +38,7 @@ This will output an image file in the folder you specified.
 ```
    get JLFct_signifROIs_fear.nii
 ```  
-3. Download BrainNet Viewer from `https://www.nitrc.org/frs/?group_id=504` or use the copy on server located here:  
+3. Download BrainNet Viewer from `https://www.nitrc.org/frs/?group_id=504` or use the copy on server located here: `/data/jux/BBL/projects/pncT1AcrossDisorder/BrainNetViewer_20171031`  
 
 4. 
    
