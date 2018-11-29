@@ -19,7 +19,7 @@ First, make sure your atlas is in .nii format (not .nii.gz).
 ```
    fslchfiletype NIFTI *.nii.gz  
 ```  
-Run the function `AssignTValueToAtlas` but check that the paths are correctly specified in `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPark_BifactorStructure/Run_AssignTValueToAtlas_ctFear.m` before running.  
+Run the function `AssignTValueToAtlas` but check that the paths are correctly specified in `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPark_BifactorStructure/Run_AssignTValueToAtlas_*.m` before running.  
 ```
    matlab -nodesktop
 ```  
@@ -34,9 +34,9 @@ OR
 ```
    Run_AssignTValueToAtlas_volOverall  
 ```  
-This will output an image file in the folder you specified.  
+This will output an image file (e.g. `JLFct_signifROIs_fear.nii`) in the folder you specified.  
 
-2. Use the function `SetColormap.m` to create a custom color palette. Check that the paths are correctly specified in /data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPark_BifactorStructure/Run_SetColormap_ctFear.m and run.  
+2. Use the function `SetColormap.m` to create a custom color palette. Check that the paths are correctly specified in /data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPark_BifactorStructure/Run_SetColormap_*.m and run.  
 ```
    matlab -nodesktop
 ```  
@@ -51,6 +51,7 @@ OR
 ```
    Run_SetColormap_volOverall  
 ```  
+This will output the colormap file (e.g. `blues_ctFear.txt`) in the folder you specified.  
 3. Download BrainNet Viewer from `https://www.nitrc.org/frs/?group_id=504` or use the copy on server located here: `/data/jux/BBL/projects/pncT1AcrossDisorder/BrainNetViewer_20171031`  
 
 4. To open BrainNet Viewer on the server:  
@@ -72,7 +73,7 @@ OR
 6. The BrainNet_Option box will open.  
    a. `Layout`: Choose Full View  
    b. `Volume`: ROI drawing  
-   c. `Volume`: Next to "Color" click on the `Load` button (choose `/data/jux/BBL/projects/pncT1AcrossDisorder/images/JLF_ct/`
+   c. `Volume`: Next to "Color" click on the `Load` button (choose `/data/jux/BBL/projects/pncT1AcrossDisorder/images/JLF_ct/blues_ctFear.txt`
    d. Ok  
 
 7. Save image  
