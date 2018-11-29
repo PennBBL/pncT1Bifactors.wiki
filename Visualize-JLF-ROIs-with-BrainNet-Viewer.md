@@ -76,7 +76,7 @@ OR
    d. Ok  
 
 7. Save image  
-   a. Take a screen shot  
+   a. File -> Save Image  
    b. File -> Exit  
 
 
